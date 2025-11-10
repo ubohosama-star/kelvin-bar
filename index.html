@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelvin Hotel</title>
+  <style>
+    :root {
+      --wine: #8b0000;
+      --light-blue: #aee7ff;
+      --white: #fff;
+      --dark: #1a1a1a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: var(--light-blue);
+      color: var(--dark);
+    }
+
+    header {
+      background: var(--wine);
+      color: var(--white);
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #5a0000;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      padding: 1rem 1.5rem;
+      display: block;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: var(--light-blue);
+      color: var(--wine);
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--wine);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .rooms, .foods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1rem;
+    }
+
+    footer {
+      background: var(--wine);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      border-radius: 10px;
+    }
+      /* Hero Section */
+    .hero {
+      background: url(https://peteroz.com.ng/wp-content/uploads/2025/06/4-Star-Hotel-Building-Design1.png);
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: purple;
+      margin-bottom: 1rem;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: red;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+     /* About */
+    .about {
+      padding: 3rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+      background: var(--gray);
+    }
+
+    .about img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 10px;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h2 {
+      color: rgb(191, 24, 24);
+      margin-bottom: 1rem;
+    }
+    
+    .contact {
+  padding: 80px 20px;
+  background: gold;
+  text-align: center;
+}
+.contact h2 {
+  color: red;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.contact input, .contact textarea {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+}
+.contact button {
+  background:var(--gold);
+  color: var(--dark);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.contact button:hover {
+  background: #b8860b;
+}
+    @media (max-width: 768px) {
+      nav a {
+        padding: 0.8rem 1rem;
+      }
+      .card img {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kelvin Hotel</h1>
+    <p>Luxury, Comfort, and Style</p>
+  </header>
+  
+  <nav>
+    <a href="#rooms">Rooms</a>
+    <a href="#foods">Foods</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+   <section class="hero" id="home">
+    <h2>Welcome to Kelvin Hotel</h2>
+    <p>Where beauty meets confidence — experience the perfect room and space transformation today!</p>
+  </section>
+
+
+  <section id="rooms">
+    <h2>Our Rooms</h2>
+    <div class="rooms">
+      <div class="card"><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=60"><div class="card-content"><h3>Deluxe Room</h3><p>Spacious room with balcony and city view.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60"><div class="card-content"><h3>Executive Suite</h3><p>Includes lounge area, minibar, and jacuzzi.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTggKCR1qXn8NtdAuB-yqg1wmKAAN-WLJvBJw&s"><div class="card-content"><h3>Single Room</h3><p>Perfect for solo travelers with comfort in mind.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZXya9NUcNWJ5JtBtVSQ9SQu4hycFh2aeI7g&s"><div class="card-content"><h3>Family Room</h3><p>Ideal for families with 2 king-size beds.</p></div></div>
+      <div class="card"><img src="https://image-tc.galaxy.tf/wijpeg-dfkpool0tp5bj5c3h8eg0vjbh/lc-20210223-143020_wide.jpg?crop=0%2C100%2C1920%2C1080"><div class="card-content"><h3>Presidential Suite</h3><p>Ultimate luxury experience with ocean view.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZXya9NUcNWJ5JtBtVSQ9SQu4hycFh2aeI7g&s"><div class="card-content"><h3>Family Room</h3><p>Ideal for families with 2 king-size beds.</p></div></div>
+      <div class="card"><img src="https://image-tc.galaxy.tf/wijpeg-dfkpool0tp5bj5c3h8eg0vjbh/lc-20210223-143020_wide.jpg?crop=0%2C100%2C1920%2C1080"><div class="card-content"><h3>Presidential Suite</h3><p>Ultimate luxury experience with ocean view.</p></div></div>  
+      <div class="card"><img src="https://i0.wp.com/bigsmallspaces.com/wp-content/uploads/2020/08/St.-Regis-Toronto-with-credit.jpg.png?fit=1691%2C1138&ssl=1"><div class="card-content"><h3>Family Room</h3><p>Ideal for families with 2 king-size beds.</p></div></div>
+    </div>
+  </section>
+
+  <section id="foods">
+    <h2>Our Foods</h2>
+
+    <h3 style="text-align:center;color:#5a0000;margin-bottom:1rem;">Breakfast (Morning Foods)</h3>
+    <div class="foods">
+      <div class="card"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=60"><div class="card-content"><h3>Pancakes & Honey</h3><p>Fluffy pancakes drizzled with golden honey and butter.</p></div></div>
+      <div class="card"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2023/09/egg-toast-recipe.jpg"><div class="card-content"><h3>Toast & Eggs</h3><p>Classic buttered toast served with scrambled eggs.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9gBjTJnLa6A4Kpv69N86A6KuSULFho_oC7w&s"><div class="card-content"><h3>Oatmeal & Fruits</h3><p>Healthy oats topped with bananas and berries.</p></div></div>
+      <div class="card"><img src="https://media.istockphoto.com/id/146903485/photo/tea-and-cookies.jpg?s=612x612&w=0&k=20&c=gP7v2iStln1qxPtMp3pBZRCOo4LS9jalpFYHAcUhVPo="><div class="card-content"><h3>Tea & Biscuits</h3><p>Refreshing tea with freshly baked butter biscuits.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN7okrvWk7V6ianU-HHfzybo8znG9cM4kicA&s"><div class="card-content"><h3>Fruit Juice Mix</h3><p>A blend of fresh orange, pineapple, and apple juice.</p></div></div>
+    </div>
+
+    <h3 style="text-align:center;color:#5a0000;margin:2rem 0 1rem;">Lunch (Afternoon Foods)</h3>
+    <div class="foods">
+      <div class="card"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60"><div class="card-content"><h3>Afternoon Salad</h3><p>Healthy mix of greens and proteins.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=60"><div class="card-content"><h3>Grilled Chicken</h3><p>Served with spiced rice and sauce.</p></div></div>
+      <div class="card"><img src="https://allnigerianfoods.com/wp-content/uploads/egg-sauce-500x450.png"><div class="card-content"><h3>Yam & Egg Sauce</h3><p>Traditional favorite with peppered egg sauce.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz-ShbNKYLc4fBCi1frny_O7yqueJPiYsWvA&s"><div class="card-content"><h3>Fried Rice & Turkey</h3><p>Classic Nigerian dish with spicy turkey.</p></div></div>
+      <div class="card"><img src="https://i.ytimg.com/vi/vqIPHibMm1s/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB3JBmJxue82O0exqZKa9iIHMtnuQ"><div class="card-content"><h3>Plantain & Beans</h3><p>Delicious combo with fried ripe plantains.</p></div></div>
+    </div>
+
+    <h3 style="text-align:center;color:#5a0000;margin:2rem 0 1rem;">Dinner (Evening Foods)</h3>
+    <div class="foods">
+      <div class="card"><img src="https://www.bellanaija.com/wp-content/uploads/2020/01/Sisi-Yemmie-Vlog.jpg"><div class="card-content"><h3>Seafood Special</h3><p>Fresh prawns, fish, and crab served hot.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScmAbjgWLKDyr9jezFujpZLKev3puH49ENGQ&s"><div class="card-content"><h3>Jollof Rice & Beef</h3><p>Richly seasoned jollof rice with grilled beef.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1601050690597-2c55f3fef7a0?auto=format&fit=crop&w=800&q=60"><div class="card-content"><h3>Pasta Alfredo</h3><p>Creamy Italian pasta with cheese and chicken.</p></div></div>
+      <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzZRzZMuL5ptIc0Kwjmyg2AEz-L9OGlKE_XQ&s"><div class="card-content"><h3>Grilled Fish</h3><p>Served with spicy sauce and vegetables.</p></div></div>
+      <div class="card"><img src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2022/06/LINK-TRAFFIC-18-1200x675.jpg"><div class="card-content"><h3>Dessert Treat</h3><p>Chocolate cake with vanilla ice cream.</p></div></div>
+    </div>
+  </section>
+
+   <section class="about" id="about">
+    <img src="https://www.shutterstock.com/image-photo/young-group-tourists-suitcases-arriving-260nw-2439560197.jpg" alt="">
+    <div class="about-text">
+      <h2>About Us</h2>
+          <p>At Kelvin Hotel, we believe that the great place is the key to confidence. Our boss (KELVIN) specialize in creating looks that highlight your natural room and place for our clinent. Whether it's a casual trim or a total transformation, we ensure every client leaves happy and satisfied. And also, enjoyed the stay</p>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Stay</h2>
+    <p style="text-align:center;margin-bottom:1rem;">Use the map below to find us and book your room today!</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.676537250275!2d7.495080674724393!3d5.008565939648039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104299b46434b3ed%3A0xc78b9f836dcbb54!2sPort%20Harcourt!5e0!3m2!1sen!2sng!4v1698748924908!5m2!1sen!2sng" allowfullscreen loading="lazy"></iframe>
+  </section>
+
+    <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>If you’d like to work with me or learn more, feel free to reach out. <br> It’s a great opportunity to connect with me! <br> I’m always open to new ideas and collaborations. <br> Let’s create something amazing together! <br> Contact me by putting your best foot forward and placing your email and name! Explore more with me!</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+   </section>
+
+  <footer>
+    <p>&copy; 2025 Kelvin Hotel. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for navigation
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
